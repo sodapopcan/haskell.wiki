@@ -1,0 +1,2 @@
+* [Functional architecture - The pits of success](https://www.youtube.com/watch?v=US8QG9I1XW0)
+  * Answered my question about where impure functions (mostly IO) are called which is at the boundary of the app.
