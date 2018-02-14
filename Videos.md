@@ -5,5 +5,6 @@
   * Clarified how all functions are actually unary
     * `f :: Int -> Int -> Int` is like `f :: Int -> (Int -> Int)` ie, if you were to call `f` with one only argument (curry it), you would get back a function of with the type `f :: Int -> Int`
     * The last `Int` is the return type—he did talk about intermediary return types here but I don't understand that yet
+  * A "witness" is a data constructor that takes no arguments that "witnesses" that its data constructor does
   * A little confused by the nested tuple stuff for anonymous `type` definitions
   
