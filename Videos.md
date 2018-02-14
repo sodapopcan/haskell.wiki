@@ -2,6 +2,8 @@
   * Answered my question about where impure functions (mostly IO) are called which is at the boundary of the app.
 
 * [Modeling Data in Haskell for Beginners](https://www.youtube.com/watch?v=p-NBJm0kIYU&t=43s)
-  * Clarified how all functions being unary actually (why, as mentioned LYAH, return value and arguments are all separated by `->`
+  * Clarified how all functions are actually unary
+    * `f :: Int -> Int -> Int` is like `f :: Int -> (Int -> Int)` ie, if you were to call `f` with one only argument (curry it), you would get back a function of with the type `f :: Int -> Int`
+    * The last `Int` is the return type—he did talk about intermediary return types here but I don't understand that yet
   * A little confused by the nested tuple stuff for anonymous `type` definitions
-  * ...need to rewatch and take better notes, basically.  Need to get the exercise given at the end.
+  
