@@ -8,3 +8,4 @@
 ### Questions
 
 * [ [Stack Overflow](https://stackoverflow.com/questions/6824255/whats-the-point-of-map-in-haskell-when-there-is-fmap) ] - `fmap` vs `map`
+* [ [Hacker News](https://news.ycombinator.com/item?id=7895719) ] - Good explanation of functors
